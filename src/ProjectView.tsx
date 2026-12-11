@@ -130,7 +130,7 @@ export default function ProjectView() {
 
       <footer>
         <p>© {new Date().getFullYear()} Sa’ad Adam</p>
-        <p>Product designer · Kwara, Nigeria</p>
+        <p>Product designer · Abuja, Nigeria</p>
         <Link to="/">All projects ↑</Link>
       </footer>
     </main>

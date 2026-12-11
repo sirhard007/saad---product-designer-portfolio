@@ -303,7 +303,7 @@ export default function Home() {
         </div>
 
         <aside className="hero-location" aria-label="Location and availability">
-          <p>Based in<br /><strong>Kwara, Nigeria</strong></p>
+          <p>Based in<br /><strong>Abuja, Nigeria</strong></p>
           <span aria-hidden="true" />
           <p>Working<br /><strong>globally</strong></p>
         </aside>
@@ -497,7 +497,7 @@ export default function Home() {
         transition={{ duration: reduceMotion ? 0.18 : 0.65, ease: [0.16, 1, 0.3, 1] }}
       >
         <p>© {new Date().getFullYear()} Sa’ad Adam</p>
-        <p>Product designer · Kwara, Nigeria</p>
+        <p>Product designer · Abuja, Nigeria</p>
         <a href="#top">Back to top ↑</a>
       </motion.footer>
     </main>
